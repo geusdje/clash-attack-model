@@ -10,7 +10,7 @@ Here are the network, its weights (`o3` and `u95`), and the code that turns a ba
 
 ## Results
 
-38 bases it never trained on, two attacks each, traps known.
+38 fully maxed bases it never trained on, two attacks each, traps known.
 
 | Model | Mode | Bases 3-starred | 3 stars | Mean destruction |
 |---|---|---|---|---|
