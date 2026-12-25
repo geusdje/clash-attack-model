@@ -1,0 +1,6 @@
+# your own paths, and what you must not redistribute
+paths.json
+replays/
+__pycache__/
+*.pyc
+*.mp4

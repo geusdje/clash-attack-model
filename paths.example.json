@@ -1,0 +1,6 @@
+{
+  "engine": "C:/path/to/clash-battle-engine/tools/clash-replay",
+  "runtime": "C:/path/to/runtime",
+  "userland": "C:/path/to/android-userland.tar",
+  "tables": "C:/path/to/game_database"
+}

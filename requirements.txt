@@ -1,0 +1,4 @@
+# tested with Python 3.14, torch 2.11, numpy 2.5, gymnasium 1.4
+torch
+numpy
+gymnasium
